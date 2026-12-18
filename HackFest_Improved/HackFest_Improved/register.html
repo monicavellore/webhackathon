@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | HackFest 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><a class="brand" href="index.html">&lt;/&gt; HackFest<span>2027</span></a><p>THE STUDENT INNOVATION CHALLENGE</p></header>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="tracks.html">Tracks</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="register.html" class="active" aria-current="page">Register</a>
+    </nav>
+    <main>
+        <section>
+        <h1>Team Registration</h1>
+        <p>This is a practice form. No registration data is saved or sent. All fields except phone number are required.</p>
+        <div class="notice">Team size: 2–4 students • Entry: Free • Demo only</div><form action="register.html#demo" method="get">
+        <label for="team">Team name</label>
+        <input id="team" type="text" placeholder="e.g. Code Creators" required>
+        <label for="leader">Team leader</label>
+        <input id="leader" type="text" required>
+        <label for="email">Email address</label>
+        <input id="email" type="email" required>
+        <label for="college">College name</label>
+        <input id="college" type="text" required>
+        <label for="phone">Phone number (optional)</label><input id="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit number"><label for="size">Team size</label>
+        <select id="size" required>
+        <option value="">Select size</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        </select>
+        <label for="track">Preferred track</label>
+        <select id="track" required>
+        <option value="">Select track</option>
+        <option>Artificial Intelligence</option>
+        <option>Healthcare</option>
+        <option>Education</option>
+        <option>Sustainability</option>
+        <option>Smart Campus</option>
+        <option>Open Innovation</option>
+        </select>
+        <label for="idea">Project idea</label>
+        <textarea id="idea" rows="4" placeholder="Describe your idea and the problem it solves" required></textarea>
+        <p>
+        <label class="check">
+        <input type="checkbox" required> I agree to the event rules.</label>
+        </p>
+        <button type="submit">Submit Demo</button> <button type="reset" class="secondary">Reset</button>
+        </form>
+        <p id="demo">Demo completed. No data was saved or sent.</p>
+        <p>Read the <a href="about.html">event rules</a> before registering.</p>
+        </section>
+    </main>
+    <footer><strong>HackFest 2027</strong><p>Think. Code. Create.</p><a href="about.html#faq">FAQs</a> · <a href="schedule.html">Schedule</a> · <a href="register.html">Register</a><p>Fictional event • Web Technology project</p></footer>
+</body>
+</html>
